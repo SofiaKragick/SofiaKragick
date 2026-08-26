@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi, I'm Sofia Kragick 👋
 
+I'm a student studying Computer Engineering at Wright State. This GitHub is for my coursework and projects. I am currently a sophomore, and I am learning more and more as I go.
 <!--
 **SofiaKragick/SofiaKragick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
